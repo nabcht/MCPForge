@@ -1,0 +1,36 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.vitest-cache/
+
+# Local runtimes and editor configuration
+.venv/
+venv/
+.cursor/
+.vscode/
+.idea/
+
+# MCPForge runtime state and generated inspection artifacts
+/.MCPForge/
+inspect-output.txt
+MCPForge.log
+/config.json
+/registry-cache.json
+/logs/
+
+# Local environment, credentials, and TLS material
+.env
+.env.*
+!.env.example
+secrets.json
+config.local.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
